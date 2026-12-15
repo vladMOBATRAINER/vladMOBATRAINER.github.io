@@ -453,6 +453,7 @@ body::after{display:none}
 }
 @media(max-width:860px){.play .num{color:var(--dusk)}}
 /* 15 Dec edits: embedded Short, rank screenshot, avatar, roomier facts */
+.reel video{display:block;width:100%;max-width:340px;height:auto;aspect-ratio:9/16;border-radius:18px;margin-inline:auto;background:#000;box-shadow:0 24px 50px -28px rgba(0,0,0,.7)}
 .short iframe{display:block;width:100%;max-width:340px;aspect-ratio:9/16;height:auto;border:0;border-radius:18px;margin-inline:auto;background:#000;box-shadow:0 24px 50px -28px rgba(0,0,0,.7)}
 .art figcaption a,.ranks figcaption a{color:inherit}
 .art a img{display:block}
@@ -671,6 +672,9 @@ body::after{display:none}
         <div><b>1st</b><span>client: Chinarach Muay Thai, Koh Phangan</span></div>
         <div><b>56</b><span>releases in the first week of testing</span></div>
       </div></div>
+    </div>
+    <div class="art">
+      <figure class="reel"><video src="assets/chinarach-reel.mp4" poster="assets/chinarach-reel-poster.webp" width="720" height="1280" controls playsinline muted loop preload="metadata" aria-label="Pipeline output: a CCTV moment from Chinarach Muay Thai cut into a vertical reel with a VS caption"></video><figcaption>Straight from the pipeline: a CCTV moment at Chinarach, cut into a vertical reel with fight-card captions and an instant replay. Shared with parental consent.</figcaption></figure>
     </div>
   </article>
 </section>
