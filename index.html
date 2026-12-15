@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Vlad Dvoretskiy · Founder-PM · MOBA Trainer, 1M+ unique users</title>
+<meta name="description" content="Vlad Dvoretskiy, Founder & CEO of MOBA Trainer and ex-pro League of Legends player. Took a game-training app to 1M+ users with a creator-led community. Open to Founding PM and Head of Community roles.">
+<meta property="og:title" content="Vlad Dvoretskiy · Founder-PM">
+<meta property="og:description" content="Ex-pro player who built MOBA Trainer to 1M+ users. Open to Founding PM and Head of Community roles.">
+<meta property="og:type" content="profile">
+<meta name="theme-color" content="#1D1930">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --ink:#191326;--ink2:#4A4458;--paper:#FBF7F2;--line:#E9E2DA;
+  --coral:#FF5C39;--pink:#FF4FA3;--violet:#6B3BFF;--sun:#FFE14A;--lime:#B8F56A;--sky:#8FC4FF;--rose:#FF9CC8;--lav:#C9B5FF;
+  --sans:"Schibsted Grotesk",system-ui,-apple-system,sans-serif;
+  --pad:clamp(20px,4.5vw,64px);
+  --padl:var(--pad);
+  --line:rgba(25,19,38,.09);
+}
+@media(min-width:1100px){:root{--padl:calc(254px + var(--pad))}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--ink);color:var(--ink);font:17px/1.5 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+p{margin:0 0 14px}
+h1,h2,h3,h4{margin:0;font-weight:800;letter-spacing:-.035em;line-height:1}
+em{font-style:normal}
+.mono{font-size:14px;font-weight:600;opacity:.7}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px}
+.side :focus-visible,.career :focus-visible,.replay :focus-visible,.contact :focus-visible,.top :focus-visible{outline-color:#fff}
+.wrap{padding-inline:max(var(--padl),env(safe-area-inset-left)) max(var(--pad),env(safe-area-inset-right))}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:var(--ink);padding:10px 14px;border-radius:10px;z-index:30}
+.skip:focus{left:8px}
+sup.r{font-size:10px;font-weight:600;vertical-align:super;margin-left:2px}
+sup.r a{position:relative;text-decoration:none;color:inherit;opacity:.65;padding:2px 4px}
+sup.r a::before{content:"";position:absolute;inset:-12px -8px}
+
+/* frame: a floating glass sidebar of spaces over one continuous colour canvas */
+.glass{-webkit-backdrop-filter:blur(28px) saturate(1.6);backdrop-filter:blur(28px) saturate(1.6)}
+.side{position:fixed;left:14px;top:14px;bottom:14px;width:232px;padding:16px 12px 16px;color:#fff;display:flex;flex-direction:column;gap:4px;z-index:5;border-radius:26px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 30px 60px -40px rgba(25,19,38,.6);-webkit-backdrop-filter:blur(28px) saturate(1.6);backdrop-filter:blur(28px) saturate(1.6)}
+.side .me{display:flex;gap:10px;align-items:center;text-decoration:none;font-weight:700;padding:6px 10px 14px;letter-spacing:-.01em}
+.side .me i{width:32px;height:32px;border-radius:10px;background:var(--ink);display:grid;place-items:center;font-style:normal;font-size:13px;font-weight:800}
+.side .status{background:rgba(255,255,255,.18);border-radius:12px;padding:10px 12px;font-size:13.5px;line-height:1.35;margin-bottom:10px}
+.side .status b{display:flex;align-items:center;gap:8px;font-weight:700}
+.side .status b::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--lime);animation:blink 1.8s ease-in-out infinite}
+@keyframes blink{50%{opacity:.3}}
+.side small{font-size:12px;font-weight:600;opacity:.8;margin:12px 10px 4px}
+.side nav{display:grid;gap:2px}
+.side nav a{display:flex;gap:11px;align-items:center;text-decoration:none;padding:10px;border-radius:12px;font-size:15px;font-weight:600;min-height:44px}
+.side nav a i{width:18px;height:18px;border-radius:6px;background:var(--c,#fff);box-shadow:0 0 0 1.5px rgba(255,255,255,.55);flex:none}
+@media(hover:hover){.side nav a:hover{background:rgba(255,255,255,.18)}}
+.side nav a.on{background:rgba(255,255,255,.92);color:var(--ink);box-shadow:0 8px 20px -12px rgba(25,19,38,.5)}
+.side .foot{margin-top:auto;font-size:12.5px;opacity:.85;padding:0 10px;line-height:1.4}
+main{overflow:clip}
+.top{display:none}
+@media(max-width:1099px){
+  .side{display:none}
+  main{margin:0;border-radius:0}
+  .top{display:flex;position:sticky;top:0;z-index:10;align-items:center;gap:12px;min-height:58px;padding:0 max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left));background:rgba(25,19,38,.42);border-bottom:1px solid rgba(255,255,255,.16);color:#fff;-webkit-backdrop-filter:blur(28px) saturate(1.6);backdrop-filter:blur(28px) saturate(1.6)}
+  .top a.me{display:flex;gap:10px;align-items:center;text-decoration:none;font-weight:700;margin-right:auto;min-height:44px}
+  .top a.me i{width:30px;height:30px;border-radius:9px;background:var(--coral);display:grid;place-items:center;font-style:normal;font-size:12px;font-weight:800}
+}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font:700 17px var(--sans);text-decoration:none;border:2px solid var(--ink);background:var(--ink);color:#fff;cursor:pointer;white-space:nowrap;transition:transform .15s ease}
+@media(hover:hover){.btn:hover{transform:translateY(-2px) rotate(-1deg)}}
+.btn.ghost{background:rgba(255,255,255,.16);color:inherit;border-color:rgba(255,255,255,.7);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+.btn.light{background:#fff;color:var(--ink);border-color:#fff}
+.top .btn{min-height:44px;padding:0 16px;font-size:15px}
+
+/* hero space */
+.hero{position:relative;background:var(--coral);color:#fff;overflow:clip;isolation:isolate}
+.blob{position:absolute;border-radius:50%;z-index:-1}
+.b1{width:min(1100px,95vw);aspect-ratio:1;right:-18%;top:-34%;background:radial-gradient(circle at 40% 40%,#FFB3D1,var(--pink) 45%,var(--violet) 85%);filter:blur(8px)}
+.b2{width:560px;aspect-ratio:1;left:-200px;bottom:-320px;background:radial-gradient(circle,#FFD24A,#FF8A1F 68%,transparent 70%);filter:blur(28px);opacity:.9}
+.hin{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,64px);align-items:center;min-height:min(880px,calc(100vh - 28px));padding-block:clamp(40px,7vw,88px)}
+.live{display:inline-block;background:rgba(25,19,38,.32);border:1px solid rgba(255,255,255,.3);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);color:#fff;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600;margin-bottom:26px}
+.hero h1{font-size:clamp(46px,5.6vw,92px);line-height:.92;letter-spacing:-.055em;font-weight:800}
+.hero .lede{font-size:clamp(18px,1.6vw,22px);line-height:1.4;font-weight:500;max-width:30ch;margin-top:28px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.scan{display:flex;flex-wrap:wrap;gap:10px 28px;margin:36px 0 0;font-size:15px}
+.scan div{max-width:24ch}
+.scan dt{font-size:13px;font-weight:600;opacity:.8}
+.scan dd{margin:0;font-weight:600;line-height:1.3}
+.stage{position:relative;padding-block:70px 60px}
+.chip{position:absolute;z-index:2;background:var(--sun);color:var(--ink);font-weight:900;border-radius:22px;padding:14px 20px 13px;font-size:clamp(30px,3vw,44px);letter-spacing:-.045em;line-height:1;box-shadow:0 18px 40px -18px rgba(25,19,38,.55)}
+.chip small{display:block;font-size:14px;font-weight:600;letter-spacing:0;margin-top:5px}
+.c1{left:-6%;top:0;transform:rotate(-7deg)}
+.c2{right:2%;top:-12px;transform:rotate(5deg);background:#fff}
+.c3{left:10%;bottom:0;transform:rotate(-3deg);background:var(--lime)}
+.win{background:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.75);color:var(--ink);border-radius:28px;padding:24px;box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 40px 90px -30px rgba(40,10,80,.6);-webkit-backdrop-filter:blur(28px) saturate(1.6);backdrop-filter:blur(28px) saturate(1.6);transform:rotate(2.2deg);transition:transform .35s ease}
+.win.picked{transform:none}
+.win .bar{display:flex;align-items:center;gap:7px;margin-bottom:18px;font-size:13px;font-weight:600;color:var(--ink2)}
+.win .bar i{width:12px;height:12px;border-radius:50%;background:rgba(25,19,38,.16)}
+.win .bar i:first-child{background:var(--coral)}
+.win .bar span{margin-left:8px}
+.win .q{font-size:clamp(23px,2.2vw,30px);font-weight:800;letter-spacing:-.03em;line-height:1.1;margin:0 0 16px}
+.opts{display:grid;gap:8px}
+.opt{display:flex;gap:12px;align-items:center;width:100%;text-align:left;min-height:56px;padding:12px 16px;border-radius:16px;border:1px solid rgba(255,255,255,.9);background:rgba(255,255,255,.6);color:var(--ink);font:600 17px var(--sans);cursor:pointer;transition:border-color .15s,background .15s}
+@media(hover:hover){.opt:hover{border-color:var(--ink)}}
+.opt i{font-style:normal;font-size:13px;font-weight:800;width:28px;height:28px;border-radius:9px;display:grid;place-items:center;background:rgba(25,19,38,.08);flex:none}
+.opt[data-picked]{border-color:var(--ink)}
+.opt[data-his]{background:var(--ink);border-color:var(--ink);color:#fff}
+.opt[data-his] i{background:var(--lime);color:var(--ink)}
+#verdict{font-size:15px;font-weight:700;margin:14px 0 0;min-height:22px;opacity:1}
+.reveal{display:none;margin-top:10px;border-top:1px solid var(--line);padding-top:14px}
+.reveal.on{display:block;scroll-margin-bottom:110px}
+.reveal p{font-size:16px;margin:0 0 8px}
+.reveal a{font-weight:700;text-underline-offset:3px}
+@media(max-width:860px){
+  .hin{grid-template-columns:minmax(0,1fr);min-height:0}
+  .stage{padding-block:0 8px;display:flex;flex-wrap:wrap;gap:10px}
+  .chip{position:static;transform:none;font-size:30px;padding:12px 16px;border-radius:18px}
+  .chip:nth-child(2){transform:rotate(2deg)}
+  .win{flex:1 1 100%;margin-top:18px;transform:rotate(1deg);border-radius:24px;padding:20px}
+  .live{margin-bottom:18px}
+}
+
+/* section heads */
+.sec{padding-block:clamp(64px,9vw,120px)}
+.sh{margin-bottom:clamp(32px,5vw,56px);max-width:900px}
+.sh h2{font-size:clamp(38px,5.4vw,84px);letter-spacing:-.05em;line-height:.93;margin-top:10px}
+.sh p{font-size:19px;margin-top:18px;max-width:52ch;font-weight:500}
+
+/* plays: glass windows over a colour field that flows on from the hero */
+#plays{color:#fff;background:
+ radial-gradient(900px 900px at 96% 9%,rgba(255,79,163,.95),transparent 62%),
+ radial-gradient(900px 1000px at 4% 30%,rgba(110,190,255,.85),transparent 62%),
+ radial-gradient(1000px 1000px at 100% 54%,rgba(255,170,60,.85),transparent 60%),
+ radial-gradient(900px 1000px at 0% 78%,rgba(255,79,163,.85),transparent 62%),
+ radial-gradient(700px 600px at 88% 90%,rgba(110,190,255,.6),transparent 62%),
+ linear-gradient(180deg,var(--coral) 0,#C84FD0 520px,var(--violet) 1300px)}
+#plays .play,#plays .index{color:var(--ink)}
+.index{display:flex;flex-wrap:wrap;gap:8px;margin:-12px 0 clamp(36px,5vw,56px)}
+.index a{display:inline-flex;gap:8px;align-items:center;min-height:44px;text-decoration:none;border-radius:999px;padding:0 16px;font-size:15px;font-weight:700;background:var(--c)}
+.index a span{font-weight:600;opacity:.6}
+.index a:nth-child(1),#p1{--c:var(--sun)}
+.index a:nth-child(2),#p2{--c:var(--rose)}
+.index a:nth-child(3),#p3{--c:var(--lime)}
+.index a:nth-child(4),#p4{--c:var(--sky)}
+.index a:nth-child(5),#p5{--c:#FFB59E}
+.play{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);column-gap:0;background:rgba(255,255,255,.64);border:1px solid rgba(255,255,255,.7);border-radius:30px;overflow:hidden;margin-bottom:clamp(28px,4vw,48px);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 40px 80px -45px rgba(25,19,38,.6);width:92%;-webkit-backdrop-filter:blur(28px) saturate(1.6);backdrop-filter:blur(28px) saturate(1.6)}
+.play:nth-of-type(even){margin-left:auto}
+.play:not(:has(.art)){width:74%}
+.play .meta{grid-column:1 / -1;background:color-mix(in srgb,var(--c) 78%,transparent);border-bottom:1px solid rgba(255,255,255,.5);display:flex;align-items:center;gap:16px;padding:14px clamp(20px,3vw,36px)}
+.play .meta::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--ink);box-shadow:19px 0 0 rgba(25,19,38,.25),38px 0 0 rgba(25,19,38,.25);margin-right:38px;flex:none}
+.play .num{font-size:22px;font-weight:900;letter-spacing:-.03em}
+.play .meta .mono{opacity:1;font-size:14px}
+.play .meta .mono br{display:none}
+.play .meta .mono{word-spacing:.05em}
+.play .body{grid-column:1;padding:clamp(24px,3.4vw,44px)}
+.play:not(:has(.art)) .body{grid-column:1 / -1}
+.play h3{font-size:clamp(28px,3.2vw,46px);letter-spacing:-.045em;line-height:.98;margin-bottom:22px}
+.play h4{font-size:14px;font-weight:700;letter-spacing:0;color:var(--ink2);margin:26px 0 8px}
+.play ol{margin:0;padding:0;list-style:none;counter-reset:c}
+.play ol li{counter-increment:c;position:relative;padding:11px 0 11px 40px;border-top:1px solid var(--line)}
+.play ol li::before{content:counter(c);position:absolute;left:0;top:11px;width:26px;height:26px;border-radius:9px;background:var(--c);display:grid;place-items:center;font-size:13px;font-weight:800}
+.nums{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.nums div{background:var(--c);border-radius:20px;padding:14px 18px 13px;flex:1 1 150px;max-width:240px}
+.nums div:nth-child(even){transform:rotate(-1.5deg)}
+.nums b{display:block;font-size:clamp(28px,2.8vw,40px);font-weight:900;letter-spacing:-.045em;line-height:1;white-space:nowrap}
+.nums div.wide{flex-basis:250px;max-width:300px}
+.nums span{display:block;font-size:14px;font-weight:600;line-height:1.3;margin-top:6px}
+.post{margin-top:22px;background:var(--ink);color:#fff;border-radius:20px;padding:16px 20px}
+.post .mono{display:block;margin-bottom:4px;color:var(--c);opacity:1}
+.post p{margin:0}
+.art{grid-column:2;background:color-mix(in srgb,var(--c) 30%,transparent);border-left:1px solid rgba(255,255,255,.5);padding:clamp(20px,3vw,36px) clamp(18px,2.4vw,30px);display:grid;gap:20px;align-content:center}
+.art figure{margin:0}
+.art figure:nth-child(odd) img{transform:rotate(2deg)}
+.art figure:nth-child(even) img{transform:rotate(-2deg)}
+.art img{border-radius:18px;box-shadow:0 24px 50px -28px rgba(25,19,38,.7)}
+.art figcaption{font-size:13.5px;font-weight:600;margin-top:12px;line-height:1.35}
+@media(max-width:900px){
+  .play,.play:not(:has(.art)){width:100%;grid-template-columns:minmax(0,1fr);border-radius:24px}
+  .play .body,.art{grid-column:1}
+  .art{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .art:has(>figure:only-child){grid-template-columns:minmax(0,300px)}
+}
+@media(max-width:520px){.art{grid-template-columns:minmax(0,1fr)}.art figure:nth-child(2){display:none}.art figure{max-width:300px}.nums div{flex-basis:130px}}
+
+/* career space */
+.replay,.career{color:#fff}
+.replay{background:radial-gradient(900px 700px at 92% 60%,rgba(255,79,163,.4),transparent 65%),radial-gradient(800px 700px at 8% 100%,rgba(107,59,255,.55),transparent 65%),linear-gradient(180deg,var(--violet) 0,var(--ink) 420px)}
+.career{background:radial-gradient(800px 700px at 8% 0,rgba(107,59,255,.55),transparent 65%),radial-gradient(900px 800px at 100% 70%,rgba(255,92,57,.3),transparent 65%),var(--ink)}
+.replay{padding-bottom:36px}
+.replay .sh p{color:#CFC9DC}
+.tl-scroll{overflow-x:auto;padding:0 var(--pad) 8px var(--padl);scrollbar-width:thin;scrollbar-color:#4A4458 transparent}
+.tl{position:relative;min-width:1000px;height:210px;margin-inline:0 56px}
+.tl .axis{position:absolute;left:0;right:0;top:120px;height:3px;border-radius:3px;background:rgba(255,255,255,.18)}
+.tl .axis .done{position:absolute;inset:0 auto 0 0;border-radius:3px;background:linear-gradient(90deg,var(--violet),var(--pink),var(--coral));width:var(--now)}
+.tl .yr{position:absolute;top:138px;transform:translateX(-50%);font-size:12px;font-weight:600;color:#A79FBA}
+.mk{position:absolute;top:121px;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;border:0;background:transparent;cursor:pointer;padding:0;color:inherit;font-family:inherit}
+.mk::after{content:"";position:absolute;inset:14px;border-radius:50%;background:var(--ink);border:3px solid #fff;transition:transform .15s}
+.mk.big::after{background:var(--sun);border-color:var(--sun)}
+@media(hover:hover){.mk:hover::after{transform:scale(1.3)}}
+.mk[aria-pressed=true]::after{transform:scale(1.35);background:var(--coral);border-color:var(--coral)}
+.mk .lab{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:12.5px;font-weight:500;color:#CFC9DC;padding:4px 6px}
+.mk.up .lab{top:-48px}
+.mk.lo .lab{top:66px}
+.mk .lab b{display:block;color:#fff;font-weight:700}
+.playhead{position:absolute;top:44px;bottom:34px;width:3px;border-radius:3px;background:var(--coral);left:var(--now);transform:translateX(-1px)}
+.playhead::before{content:"Now";position:absolute;top:-30px;left:50%;transform:translateX(-50%);font-size:13px;font-weight:800;color:var(--ink);background:var(--lime);border-radius:999px;padding:3px 10px}
+.tl-detail{margin:26px var(--pad) 0 var(--padl);max-width:720px;min-height:104px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);box-shadow:inset 0 1px 0 rgba(255,255,255,.25);color:#fff;border-radius:22px;padding:18px 22px;-webkit-backdrop-filter:blur(28px) saturate(1.6);backdrop-filter:blur(28px) saturate(1.6)}
+.tl-detail .mono{display:block;margin-bottom:4px}
+.tl-detail p{font-size:19px;line-height:1.35;margin:0;font-weight:600}
+.tl-hint{margin:16px var(--pad) 0 var(--padl);color:#A79FBA}
+@media(min-width:1400px){.tl-hint{display:none}}
+.career{padding-block:28px clamp(72px,9vw,120px)}
+.jobs{border-top:1px solid rgba(255,255,255,.2)}
+.job{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.2);align-items:baseline}
+.job .d{grid-column:1 / span 3;font-size:14px;font-weight:600;color:#A79FBA}
+.job .r{grid-column:4 / span 4;font-weight:800;font-size:20px;letter-spacing:-.02em}
+.job .r small{display:block;font-weight:500;font-size:15px;color:#CFC9DC;letter-spacing:0}
+.job .w{grid-column:8 / span 5;color:#CFC9DC;font-size:15.5px}
+@media(max-width:760px){.job .d,.job .r,.job .w{grid-column:1 / -1}.job .r{margin:4px 0}}
+.off{display:flex;flex-wrap:wrap;gap:14px;margin-top:44px}
+.off div{background:var(--sun);color:var(--ink);border-radius:22px;padding:16px 20px;flex:1 1 240px;max-width:360px}
+.off div:nth-child(2){background:var(--rose);transform:rotate(-1.5deg)}
+.off div:nth-child(3){background:var(--sky)}
+.off b{display:block;font-size:24px;font-weight:900;letter-spacing:-.035em;line-height:1.05;margin:4px 0}
+.off span{font-size:14.5px;font-weight:600}
+.off .mono{opacity:.7}
+
+/* looking for */
+.want{color:#fff;background:radial-gradient(700px 520px at 96% 62%,rgba(255,79,163,.9),transparent 62%),radial-gradient(700px 600px at 0 60%,rgba(110,190,255,.5),transparent 62%),linear-gradient(180deg,var(--ink) 0,var(--violet) 380px)}
+.roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+.role{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.36);box-shadow:inset 0 1px 0 rgba(255,255,255,.35);color:#fff;border-radius:26px;padding:22px 24px 12px;-webkit-backdrop-filter:blur(28px) saturate(1.6);backdrop-filter:blur(28px) saturate(1.6)}
+.role:nth-child(2){transform:rotate(-1.2deg);margin-top:28px}
+.role:nth-child(1){background:rgba(255,255,255,.7);color:var(--ink)}
+.role h3{font-size:28px;letter-spacing:-.04em;margin:8px 0 10px;line-height:1}
+.role p{font-size:16px;font-weight:500}
+@media(max-width:860px){.roles{grid-template-columns:minmax(0,1fr)}.role:nth-child(2){margin-top:0}}
+
+/* contact */
+.contact{position:relative;background:radial-gradient(700px 600px at 0 100%,rgba(255,210,74,.85),transparent 65%),linear-gradient(180deg,var(--violet) 0,#C84FD0 220px,var(--coral) 520px);color:#fff;padding-block:clamp(72px,11vw,150px);overflow:clip;isolation:isolate}
+.contact::before{content:"";position:absolute;z-index:-1;width:min(620px,80vw);aspect-ratio:1;border-radius:50%;right:-6%;bottom:14%;background:radial-gradient(circle at 40% 40%,#FFB3D1,var(--pink) 50%,transparent 72%);filter:blur(30px)}
+.contact h2{font-size:clamp(64px,12vw,190px);letter-spacing:-.06em;line-height:.85}
+.contact .mail{display:inline-block;margin-top:32px;font-size:clamp(21px,3.2vw,44px);font-weight:800;letter-spacing:-.035em;text-decoration:none;background:rgba(255,255,255,.66);border:1px solid rgba(255,255,255,.8);color:var(--ink);border-radius:18px;padding:10px 18px;-webkit-backdrop-filter:blur(28px) saturate(1.6);backdrop-filter:blur(28px) saturate(1.6);overflow-wrap:anywhere}
+.row2{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:64px;border-top:2px solid rgba(255,255,255,.5);padding-top:20px}
+.facts p{margin:4px 0 0;font-size:16px;font-weight:600}
+@media(max-width:860px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* receipts */
+.receipts{padding-block:96px 80px;color:#fff;background:linear-gradient(180deg,var(--coral) 0,var(--ink) 260px)}
+.receipts .sh h2{font-size:clamp(30px,3.6vw,52px)}
+.receipts ol{columns:2 340px;column-gap:44px;margin:0;padding-left:22px;font-size:14.5px;color:#CFC9DC}
+.receipts li{break-inside:avoid;margin-bottom:9px;padding-left:4px}
+.receipts li:target{color:var(--ink);background:var(--sun);border-radius:8px}
+.receipts li::marker{color:#A79FBA}
+footer{padding-block:6px 110px;font-size:14px;color:#A79FBA}
+@media(min-width:1100px){footer{padding-bottom:20px}}
+@media(max-width:1099px){footer{padding-top:24px}}
+
+/* mobile dock */
+.dock{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:15;display:none;gap:8px;padding:8px;border-radius:999px;background:rgba(25,19,38,.5);border:1px solid rgba(255,255,255,.2);-webkit-backdrop-filter:blur(24px) saturate(1.6);backdrop-filter:blur(24px) saturate(1.6);box-shadow:0 12px 30px -10px rgba(0,0,0,.6);transform:translateY(160%);transition:transform .25s ease}
+.dock.on{transform:none}
+.dock a{flex:1;min-height:48px;font-size:16px}
+.dock .btn{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+.dock .btn.ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4)}
+@media(max-width:760px){.dock{display:flex}}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+
+/* phones and tablets: a light, airy page. One soft aurora stays fixed behind, and frosted panes scroll over it */
+@media(max-width:1099px){
+  html{background:#F6F2FA}
+  body{background:none}
+  body::before{content:"";position:fixed;inset:0;z-index:-1;background:
+    radial-gradient(75vw 42vh at 92% 6%,rgba(255,92,57,.5),transparent 70%),
+    radial-gradient(80vw 46vh at -8% 40%,rgba(107,59,255,.4),transparent 70%),
+    radial-gradient(80vw 42vh at 108% 72%,rgba(255,79,163,.42),transparent 70%),
+    radial-gradient(70vw 36vh at 8% 104%,rgba(110,190,255,.55),transparent 70%)}
+  .top{top:8px;margin:8px 10px 0;border-radius:999px;padding:0 7px 0 14px;background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.85);color:var(--ink);box-shadow:inset 0 1px 0 #fff,0 14px 30px -18px rgba(25,19,38,.45)}
+  .top .btn{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .hero,#plays,.want,.contact,.receipts{background:none;color:var(--ink)}
+  .blob,.contact::before{display:none}
+  .live{background:rgba(255,255,255,.5);border-color:rgba(255,255,255,.85);color:var(--ink)}
+  .btn.ghost{background:rgba(255,255,255,.45);border-color:rgba(255,255,255,.9)}
+  .win,.play,.role,.contact .mail{background:rgba(255,255,255,.5);border-color:rgba(255,255,255,.85)}
+  .win{box-shadow:inset 0 1px 0 #fff,0 30px 60px -34px rgba(60,30,120,.5)}
+  .play .meta{background:color-mix(in srgb,var(--c) 60%,transparent)}
+  .art{background:color-mix(in srgb,var(--c) 22%,transparent)}
+  .replay,.career{margin-inline:10px;background:rgba(25,19,38,.84);-webkit-backdrop-filter:blur(28px) saturate(1.6);backdrop-filter:blur(28px) saturate(1.6)}
+  .replay{border-radius:30px 30px 0 0}
+  .career{border-radius:0 0 30px 30px}
+  .role,.role:nth-child(1){color:var(--ink)}
+  .facts{border-top-color:var(--line)}
+  .receipts{padding-top:48px}
+  .receipts ol,footer{color:var(--ink2)}
+  .dock{background:rgba(255,255,255,.6);border-color:rgba(255,255,255,.9);box-shadow:inset 0 1px 0 #fff,0 16px 34px -14px rgba(25,19,38,.5)}
+  .dock .btn{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .dock .btn.ghost{background:rgba(255,255,255,.55);color:var(--ink);border-color:rgba(25,19,38,.12)}
+}
+
+.toggle{display:none}
+/* phones, second pass: a living aurora, glass cards, cases that lead with the numbers */
+@media(max-width:1099px){
+  body::before{inset:-20vh -30vw;background:
+    radial-gradient(38vw 26vh at 78% 18%,rgba(255,92,57,.55),transparent 70%),
+    radial-gradient(42vw 28vh at 22% 46%,rgba(107,59,255,.42),transparent 70%),
+    radial-gradient(40vw 26vh at 80% 70%,rgba(255,79,163,.45),transparent 70%),
+    radial-gradient(40vw 26vh at 30% 92%,rgba(110,190,255,.6),transparent 70%);
+    animation:aurora 22s ease-in-out infinite alternate}
+  body::after{content:"";position:fixed;z-index:-1;width:70vw;aspect-ratio:1;border-radius:50%;left:-20vw;top:30vh;background:radial-gradient(circle,rgba(255,210,74,.55),transparent 68%);filter:blur(10px);animation:drift 17s ease-in-out infinite alternate}
+}
+@keyframes aurora{0%{transform:translate3d(0,0,0) rotate(0)}50%{transform:translate3d(-8vw,6vh,0) rotate(8deg)}100%{transform:translate3d(6vw,-4vh,0) rotate(-6deg)}}
+@keyframes drift{to{transform:translate3d(70vw,30vh,0) scale(1.3)}}
+@media(max-width:860px){
+  .hin{padding-block:28px 40px}
+  .hero h1{font-size:clamp(44px,13vw,64px);line-height:.9}
+  .hero .lede{font-size:18px;margin-top:18px}
+  .ctas{margin-top:22px}
+  .ctas .btn{flex:1 1 0;padding:0 14px}
+  .scan{display:grid;gap:0;margin-top:22px;padding:4px 16px;border-radius:22px;background:rgba(255,255,255,.42);border:1px solid rgba(255,255,255,.85);box-shadow:inset 0 1px 0 #fff;-webkit-backdrop-filter:blur(24px) saturate(1.6);backdrop-filter:blur(24px) saturate(1.6)}
+  .scan div{max-width:none;display:grid;grid-template-columns:62px 1fr;gap:10px;padding:11px 0;border-top:1px solid var(--line)}
+  .scan div:first-child{border-top:0}
+  .scan dt{opacity:.6;padding-top:1px}
+  .stage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:4px}
+  .chip,.chip:nth-child(2){transform:none;font-size:27px;padding:14px 12px 12px;border-radius:20px;text-align:left}
+  .chip.c1{transform:rotate(-3deg)}.chip.c3{transform:rotate(2deg)}
+  .win{grid-column:1 / -1;transform:none;margin-top:14px;padding:18px}
+  .win .bar span{font-size:12px}
+  .win .q{font-size:22px}
+  .opt{min-height:52px;font-size:16px}
+  .sec{padding-block:56px}
+  .sh h2{font-size:clamp(36px,10.5vw,52px)}
+  .sh p{font-size:17px}
+  .index{flex-wrap:nowrap;overflow-x:auto;margin-inline:calc(-1 * var(--pad));padding:2px var(--pad) 6px;scrollbar-width:none}
+  .index::-webkit-scrollbar{display:none}
+  .index a{flex:none;background:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.85);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+  .index a span{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:7px;background:var(--c);opacity:1;font-size:12px}
+  .play{border-radius:28px;margin-bottom:18px}
+  .play .meta{background:transparent;border-bottom:1px solid var(--line);padding:14px 20px}
+  .play .meta::before{display:none}
+  .play .num{width:34px;height:34px;border-radius:11px;background:var(--c);display:grid;place-items:center;font-size:15px}
+  .play .meta .mono{font-size:13px;opacity:.65}
+  .play .body{display:flex;flex-direction:column;padding:20px 20px 22px}
+  .play h3{font-size:clamp(27px,7.6vw,34px);margin-bottom:6px}
+  .play .more{order:3}
+  .play .moved{order:1}
+  .play .post{order:2}
+  .play .more:not(.open)>:not(.toggle){display:none}
+  .more>h4:first-child{margin-top:18px}
+  .toggle{order:4;margin-top:16px;display:flex;align-items:center;justify-content:space-between;width:100%;min-height:50px;padding:0 18px;border-radius:16px;border:1px solid rgba(255,255,255,.9);background:rgba(255,255,255,.55);font:700 16px var(--sans);color:var(--ink);cursor:pointer}
+  .toggle::after{content:"+";font-size:22px;font-weight:600;line-height:1;transition:transform .2s}
+  .more.open .toggle::after{transform:rotate(45deg)}
+  .nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .nums div,.nums div.wide{max-width:none;padding:13px 14px 12px;border-radius:18px}
+  .nums div.wide{grid-column:1 / -1}
+  .nums div:nth-child(even){transform:none}
+  .nums b{font-size:30px}
+  .nums span{font-size:13px}
+  .art{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:72%;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px;border-left:0;border-top:1px solid rgba(255,255,255,.6);scrollbar-width:none}
+  .art::-webkit-scrollbar{display:none}
+  .art figure{scroll-snap-align:start;max-width:none}
+  .art figure:nth-child(2){display:block}
+  .art figure img{transform:none!important}
+  .art:has(>figure:only-child){grid-auto-columns:80%}
+  .replay,.career{margin-inline:10px}
+  .roles{gap:10px}
+  .role:nth-child(2){transform:none}
+  .contact h2{font-size:clamp(58px,17vw,84px)}
+  .contact .mail{font-size:clamp(18px,5.6vw,24px);transform:none;display:block;text-align:center}
+  .row2 .btn{flex:1 1 40%}
+  .facts{gap:14px;padding:16px;border-radius:22px;border:1px solid rgba(255,255,255,.85);background:rgba(255,255,255,.4);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+}
+@media (prefers-reduced-motion:reduce){body::before,body::after{animation:none}}
+
+/* Dusk palette (chosen 15 Dec 2026): one calm dark canvas with muted violet, mauve and peach light.
+   The glow stays fixed behind the page, so the glass panes slide over it on every screen size. */
+:root{--coral:#E98A6E;--pink:#C978B8;--violet:#7E62D6;--sun:#F2DC8C;--lime:#CDE8A8;--sky:#A8C6EE;--rose:#E7AACB;--lav:#C9BAF0;--dusk:#1D1930;--line:rgba(255,255,255,.12)}
+html,body{background:var(--dusk)}
+body{color:#F4EFFA}
+body::before{content:"";position:fixed;inset:-10vh -10vw;z-index:-1;pointer-events:none;background:
+  radial-gradient(48vw 44vh at 84% 10%,rgba(150,110,220,.55),transparent 70%),
+  radial-gradient(40vw 40vh at 10% 42%,rgba(196,120,190,.32),transparent 70%),
+  radial-gradient(44vw 42vh at 92% 76%,rgba(233,138,110,.26),transparent 70%),
+  radial-gradient(40vw 36vh at 18% 104%,rgba(110,140,230,.3),transparent 70%);
+  animation:aurora 26s ease-in-out infinite alternate}
+body::after{display:none}
+.hero,#plays,.replay,.career,.want,.contact,.receipts{background:none!important;color:#F4EFFA}
+.blob,.contact::before{display:none}
+.side{color:#F4EFFA;background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 30px 60px -40px rgba(0,0,0,.6)}
+.side .me i{background:#F4EFFA;color:var(--dusk)}
+.side .status{background:rgba(255,255,255,.07)}
+.side nav a.on{background:rgba(255,255,255,.9);color:var(--dusk)}
+.side nav a i{box-shadow:0 0 0 1.5px rgba(255,255,255,.25)}
+.live{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16);color:#F4EFFA}
+.btn{background:#F4EFFA;color:var(--dusk);border-color:#F4EFFA}
+.btn.ghost,.btn.light{background:rgba(255,255,255,.07);color:#F4EFFA;border-color:rgba(255,255,255,.28)}
+.chip{color:var(--dusk)}
+.chip.c2{background:#F4EFFA}
+.win{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.16);color:#F4EFFA;box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 40px 90px -30px rgba(0,0,0,.6)}
+.win .bar{color:#B9B0CC}
+.win .bar i{background:rgba(255,255,255,.18)}
+.opt{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.14);color:#F4EFFA}
+.opt i{background:rgba(255,255,255,.1)}
+@media(hover:hover){.opt:hover{border-color:rgba(255,255,255,.5)}}
+.opt[data-picked]{border-color:#F4EFFA}
+.opt[data-his]{background:#F4EFFA;border-color:#F4EFFA;color:var(--dusk)}
+.reveal{border-top-color:var(--line)}
+.mono{opacity:.65}
+#plays .play,#plays .index{color:#F4EFFA}
+.index a{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);color:#F4EFFA}
+.index a span{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 4px;border-radius:7px;background:var(--c);color:var(--dusk);opacity:1;font-size:12px}
+.play{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14);box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 40px 80px -45px rgba(0,0,0,.7)}
+.play .meta{background:rgba(255,255,255,.04);border-bottom:1px solid var(--line);color:#F4EFFA}
+.play .meta::before{background:var(--c);box-shadow:19px 0 0 rgba(255,255,255,.18),38px 0 0 rgba(255,255,255,.18)}
+.play .num{color:var(--c)}
+.play h4{color:#B9B0CC}
+.play ol li{border-top-color:var(--line)}
+.play ol li::before{color:var(--dusk)}
+.nums div{color:var(--dusk)}
+.post{background:rgba(0,0,0,.25);border:1px solid var(--line)}
+.art{background:color-mix(in srgb,var(--c) 10%,transparent);border-left-color:var(--line)}
+.toggle{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16);color:#F4EFFA}
+.tl .axis .done{background:linear-gradient(90deg,var(--violet),var(--pink),var(--coral))}
+.tl-detail{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16)}
+.jobs,.job{border-color:var(--line)!important}
+.off div{color:var(--dusk)}
+.role,.role:nth-child(1){background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16);color:#F4EFFA}
+.role:nth-child(1){background:rgba(255,255,255,.12)}
+.contact .mail{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:#F4EFFA}
+.facts{border-top-color:var(--line)}
+.receipts ol,footer{color:#B9B0CC}
+.receipts li:target{color:var(--dusk)}
+:focus-visible{outline-color:#F4EFFA}
+@media(max-width:1099px){
+  html{background:var(--dusk)}
+  .top{background:rgba(29,25,48,.55);border-color:rgba(255,255,255,.14);color:#F4EFFA;box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 14px 30px -18px rgba(0,0,0,.6)}
+  .top .btn{background:#F4EFFA;color:var(--dusk);border-color:#F4EFFA}
+  .live,.btn.ghost{color:#F4EFFA}
+  .win,.play,.role,.contact .mail{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16)}
+  .win{box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 30px 60px -34px rgba(0,0,0,.6)}
+  .play .meta{background:transparent}
+  .art{background:color-mix(in srgb,var(--c) 10%,transparent);border-top-color:var(--line)}
+  .replay,.career{margin-inline:0;background:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+  .role,.role:nth-child(1){color:#F4EFFA}
+  .scan{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16);box-shadow:none}
+  .index a{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.14)}
+  .facts{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14)}
+  .receipts ol,footer{color:#B9B0CC}
+  .dock{background:rgba(29,25,48,.6);border-color:rgba(255,255,255,.16);box-shadow:0 16px 34px -14px rgba(0,0,0,.6)}
+  .dock .btn{background:#F4EFFA;color:var(--dusk);border-color:#F4EFFA}
+  .dock .btn.ghost{background:rgba(255,255,255,.08);color:#F4EFFA;border-color:rgba(255,255,255,.25)}
+}
+@media(max-width:860px){.play .num{color:var(--dusk)}}
+/* 15 Dec edits: embedded Short, rank screenshot, avatar, roomier facts */
+.short iframe{display:block;width:100%;max-width:340px;aspect-ratio:9/16;height:auto;border:0;border-radius:18px;margin-inline:auto;background:#000;box-shadow:0 24px 50px -28px rgba(0,0,0,.7)}
+.art figcaption a,.ranks figcaption a{color:inherit}
+.art a img{display:block}
+.ranks{margin:28px 0 0}
+.gh{margin:24px 0 0}.gh img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}.gh figcaption{font-size:14px;margin-top:10px;color:#B9B0CC}.gh figcaption a{color:inherit}
+.ranks{max-width:760px}.ranks img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}
+.ranks figcaption{font-size:14px;margin-top:10px;color:#B9B0CC}
+.av{width:32px;height:32px;border-radius:50%;object-fit:cover;flex:none}
+.facts{padding:24px 24px 32px;row-gap:28px}
+.facts p{line-height:1.4}
+.contact{padding-bottom:clamp(110px,13vw,180px)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<aside class="side" aria-label="Spaces">
+  <a class="me" href="#top"><img class="av" src="assets/vlad.webp" width="480" height="480" alt="">Vlad Dvoretskiy</a>
+  <div class="status"><b>Open to work</b>Founding PM, PM or Head of Community</div>
+  <small>Spaces</small>
+  <nav id="spaces">
+    <a href="#top" style="--c:var(--coral)"><i></i>Hello</a>
+    <a href="#plays" style="--c:var(--sun)"><i></i>Five plays</a>
+    <a href="#replay" style="--c:var(--pink)"><i></i>Career</a>
+    <a href="#want" style="--c:var(--violet)"><i></i>Looking for</a>
+    <a href="#contact" style="--c:var(--lime)"><i></i>Contact</a>
+  </nav>
+  <small>Pinned</small>
+  <nav>
+    <a href="mailto:dvoretskiyvlad@gmail.com?subject=Role%20for%20Vlad" style="--c:var(--sky)"><i></i>Email me</a>
+    <a href="https://www.linkedin.com/in/vlad-dvoretskiy" rel="noopener" style="--c:var(--lav)"><i></i>LinkedIn</a>
+  </nav>
+  <p class="foot">Dutch citizen in Thailand.<br>Remote, or relocates anywhere.</p>
+</aside>
+
+<header class="top">
+  <a class="me" href="#top"><img class="av" src="assets/vlad.webp" width="480" height="480" alt="">Vlad Dvoretskiy</a>
+  <a class="btn light" href="mailto:dvoretskiyvlad@gmail.com?subject=Role%20for%20Vlad">Email me</a>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="hin wrap">
+    <div class="copy">
+      <span class="live">Open to Founding PM · Head of Community</span>
+      <h1>Pro e&#8209;sports player turned founder&#8209;PM</h1>
+      <p class="lede">I was a pro player for six years, at Challenger level. Then I founded MOBA Trainer and grew it to 1M+ unique users with creators instead of ads.</p>
+      <div class="ctas">
+        <a class="btn" href="mailto:dvoretskiyvlad@gmail.com?subject=Role%20for%20Vlad">Email me</a>
+        <a class="btn ghost" href="#plays">See five plays</a>
+      </div>
+      <dl class="scan" aria-label="The short version">
+        <div><dt>Now</dt><dd>Founder &amp; CEO, MOBA Trainer</dd></div>
+        <div><dt>Before</dt><dd>Pro League of Legends player, 2017 to 2023</dd></div>
+        <div><dt>Led</dt><dd>A team of 20, then a team of one with AI agents</dd></div>
+      </dl>
+    </div>
+    <div class="stage">
+      <div class="chip c1">1M+<small>unique users</small></div>
+      <div class="chip c2">€13k<small>MRR</small></div>
+      <div class="chip c3">40M+<small>creator views</small></div>
+      <div class="win" id="call">
+        <div class="bar"><i></i><i></i><i></i><span>A real moment from my work · Ubisoft R6 Siege campaign</span></div>
+        <p class="q">The campaign works, but some puzzles feel less credible to players. Who writes the next batch?</p>
+        <div class="opts" role="group" aria-label="Your call">
+          <button class="opt" data-k="a" aria-pressed="false"><i>A</i>More creators, so there are more puzzles</button>
+          <button class="opt" data-k="b" aria-pressed="false"><i>B</i>Generate them with AI, faster and cheaper</button>
+          <button class="opt" data-k="c" data-right aria-pressed="false"><i>C</i>Only pro players and coaches</button>
+        </div>
+        <p id="verdict" aria-live="polite"></p>
+        <div class="reveal" id="reveal">
+          <p>Puzzles from lower-ranked authors weakened credibility, so next time every puzzle comes from pros and coaches. The campaign still reached 87.4% completion.</p>
+          <p>MOBA Trainer teaches players the same way: pause a real moment, ask for the call. <a href="#p3">Read the full play.</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec wrap" id="plays" aria-labelledby="plays-h">
+  <div class="sh">
+    <span class="mono">Five plays</span>
+    <h2 id="plays-h">Five problems I owned, start to finish.</h2>
+    <p>Each one: the situation, the calls I made, and what moved.</p>
+  </div>
+  <nav class="index" aria-label="Plays">
+    <a href="#p1"><span>01</span>Product</a>
+    <a href="#p2"><span>02</span>Community</a>
+    <a href="#p3"><span>03</span>Partnership</a>
+    <a href="#p4"><span>04</span>Operating model</a>
+    <a href="#p5"><span>05</span>New market</a>
+  </nav>
+
+  <article class="play grid rv" id="p1" aria-labelledby="p1-h">
+    <div class="meta"><div class="num">01</div><span class="mono">Product · 2024 to now · Founder &amp; CEO</span></div>
+    <div class="body">
+      <h3 id="p1-h">From a pro's insight to a product with 1M+ users</h3>
+      <div class="more"><h4>The situation</h4>
+      <p>League of Legends players lose games on decisions, not only mechanics. Guides and VOD reviews explain decisions but don't train them.</p>
+      <h4>My calls</h4>
+      <ol>
+        <li>I turned pro-level game knowledge into interactive puzzles built from real ranked moments, plus a map of 51 strategy patterns.</li>
+        <li>I recruited Challenger players and ex-LEC coaches to author the puzzles, and added Moti, an AI coach that reads the player's own games.</li>
+        <li>I took it from the browser to desktop, iPhone, Android and Discord, in 12 languages.</li>
+      </ol>
+      </div>
+      <div class="moved"><h4>What moved</h4>
+      <div class="nums">
+        <div><b>1M+</b><span>unique users</span></div>
+        <div><b>~200K</b><span>monthly active users, League product</span></div>
+        <div class="wide"><b>51% → 58%</b><span>win rate for most botlaners who trained 15+ days</span></div>
+        <div><b>12</b><span>languages on 6 platforms</span></div>
+        <div><b>€13k</b><span>MRR</span></div>
+      </div></div>
+    </div>
+    <div class="art">
+      <figure><img src="assets/train-the-calls.webp" width="720" height="819" alt="MOBA Trainer post: Train the calls that win games, with the draft puzzle screen" loading="lazy"><figcaption>Draft puzzles: pick the champion a pro would pick.</figcaption></figure>
+      <figure><img src="assets/patterns.webp" width="720" height="819" alt="MOBA Trainer post: 51 patterns to master, with the pattern map screen" loading="lazy"><figcaption>The 51-pattern map.</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="play grid rv" id="p2" aria-labelledby="p2-h">
+    <div class="meta"><div class="num">02</div><span class="mono">Community · 2024 to now · Creators &amp; Discord</span></div>
+    <div class="body">
+      <h3 id="p2-h">A creator-led community instead of an ad budget</h3>
+      <div class="more"><h4>The situation</h4>
+      <p>Paid ads are expensive for a niche gaming tool. The audience trusts creators, not ads.</p>
+      <h4>My calls</h4>
+      <ol>
+        <li>I built a creator partner program end to end: outreach to creators and agencies, a two-minute application, per-creator links, codes and stream widgets, revenue share or fixed deals.</li>
+        <li>I built Creator Island, an internal tool for applications, payouts and creator analytics.</li>
+        <li>I grew a Discord with an ideas board, an /idea command and a daily build update, so players see what ships and get credit for their ideas.</li>
+      </ol>
+      </div>
+      <div class="moved"><h4>What moved</h4>
+      <div class="nums">
+        <div><b>40M+</b><span>views on partner content</span></div>
+        <div><b>Top 5%</b><span>of a creator's channel views: where our content averaged</span></div>
+        <div><b>1.8M</b><span>views on the best single Short</span></div>
+      </div></div>
+    </div>
+    <div class="art offset">
+      <figure class="short"><iframe src="https://www.youtube-nocookie.com/embed/gIYCmWbknBM?rel=0&amp;playsinline=1" title="No Arm Whatley puzzle Short, 1.8M views" loading="lazy" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><figcaption>Our most-watched puzzle Short: 1.8M views on No Arm Whatley's channel. <a href="https://www.youtube.com/shorts/gIYCmWbknBM" rel="noopener">Open on YouTube</a></figcaption></figure>
+    </div>
+  </article>
+
+  <article class="play grid rv" id="p3" aria-labelledby="p3-h">
+    <div class="meta"><div class="num">03</div><span class="mono">Partnership · 2026 · Ubisoft · R6 Siege</span></div>
+    <div class="body">
+      <h3 id="p3-h">Taking the puzzle format to a AAA publisher</h3>
+      <div class="more"><h4>The situation</h4>
+      <p>Could the puzzle format work outside League, in a shooter, for a publisher's marketing team? Ubisoft's Rainbow Six Siege team agreed to test it.</p>
+      <h4>My calls</h4>
+      <ol>
+        <li>I ran a branded campaign with puzzle content from 4 creators and launched on the agreed date.</li>
+        <li>I added mobile support mid-campaign.</li>
+        <li>I wrote the follow-up pitch with three options: a one-off campaign, several campaigns, or a long-term revenue share.</li>
+      </ol>
+      </div>
+      <div class="moved"><h4>What moved</h4>
+      <div class="nums">
+        <div><b>~57k</b><span>visitors</span></div>
+        <div><b>17,850</b><span>emails collected</span></div>
+        <div><b>87.4%</b><span>completion among desktop players who started</span></div>
+      </div></div>
+      <div class="post"><span class="mono">Post-game</span><p>Lower-ranked authors weakened credibility. Next time, every puzzle comes from pro players and coaches.</p></div>
+    </div>
+    <div class="art">
+      <figure><a href="https://www.ubisoft.com/en-gb/esports/rainbow-six/siege/news-updates/66pUKBhFs33XLhvHmqpXQw/introducing-r6-x-mobatrainer" rel="noopener"><img src="assets/r6-thumbnail.webp" width="960" height="540" alt="Rainbow Six Siege x MOBA Trainer: Tactical Challenges" loading="lazy"></a><figcaption>Ubisoft's announcement: <a href="https://www.ubisoft.com/en-gb/esports/rainbow-six/siege/news-updates/66pUKBhFs33XLhvHmqpXQw/introducing-r6-x-mobatrainer" rel="noopener">Introducing R6 x MobaTrainer</a> on ubisoft.com.</figcaption></figure>
+      <figure><img src="assets/r6-campaign.webp" width="1120" height="628" alt="Campaign key art: puzzles co-produced with R6 creators Macie Jay, Fastanne, KingGeorge and Royal Penguin, with Salt Lake City skins as prizes" loading="lazy"><figcaption>Co-produced with four R6 creators. <a href="https://www.mobatrainer.com/rainbow-six-siege/partnership-mobatrainer-and-ubisoft-r6" rel="noopener">Campaign page</a></figcaption></figure>
+    </div>
+  </article>
+
+  <article class="play grid rv" id="p4" aria-labelledby="p4-h">
+    <div class="meta"><div class="num">04</div><span class="mono">Operating model · 9 months with 20 · 4 months solo</span></div>
+    <div class="body">
+      <h3 id="p4-h">From a team of 20 to a team of one with AI agents</h3>
+      <div class="more"><h4>The situation</h4>
+      <p>After early funding, the company had 20 people. Then it had to cut costs and keep shipping.</p>
+      <h4>My calls</h4>
+      <ol>
+        <li>I led the team for 9 months, then cut costs and took over product, engineering, releases and community myself.</li>
+        <li>I built an operating system of AI agents: they ship code across the desktop, mobile and web repos, and a daily run drafts the build update for my approval.</li>
+        <li>I keep a claims registry, so every public number traces back to a source.</li>
+      </ol>
+      </div>
+      <div class="moved"><h4>What moved</h4>
+      <div class="nums">
+        <div><b>100+</b><span>pull requests a week, for the last 4 months</span></div>
+        <div><b>6</b><span>platforms: web, Windows, Mac, iPhone, Android, Discord</span></div>
+      </div></div>
+      <figure class="gh"><a href="https://github.com/vladMOBATRAINER" rel="noopener"><img src="assets/github-contributions.webp" width="1316" height="340" alt="Vlad's GitHub contribution graph for the last year" loading="lazy"></a><figcaption>My GitHub contributions over the last 12 months, from <a href="https://github.com/vladMOBATRAINER" rel="noopener">my GitHub profile</a>.</figcaption></figure>
+    </div>
+    <div class="art">
+      <figure><img src="assets/two-years.webp" width="720" height="819" alt="MOBA Trainer post: Two years of MOBA Trainer. From today, we share every update here" loading="lazy"><figcaption>Every update is shared with players. A daily run drafts it, I approve it.</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="play grid rv" id="p5" aria-labelledby="p5-h">
+    <div class="meta"><div class="num">05</div><span class="mono">New market · Dec 2026 · Muay Thai gyms</span></div>
+    <div class="body">
+      <h3 id="p5-h">The AI-native build loop, outside gaming: gym CCTV into social clips</h3>
+      <div class="more"><h4>The situation</h4>
+      <p>Gyms film every session on CCTV but post almost nothing, because editing takes hours.</p>
+      <h4>My calls</h4>
+      <ol>
+        <li>I designed a pipeline that records gym cameras on a schedule, finds the best moments by motion and impact sound, labels them with Gemini or Claude, and cuts vertical clips with a virtual camera.</li>
+        <li>Every clip passes an AI review plus my own verdict. Nothing is posted without the fighter's OK, and kids need a parent's consent.</li>
+        <li>I shipped 56 releases in a week of testing, each one driven by feedback on real clips.</li>
+      </ol>
+      </div>
+      <div class="moved"><h4>What moved</h4>
+      <div class="nums">
+        <div><b>$1.5k</b><span>setup price per gym</span></div>
+        <div><b>1st</b><span>client: Chinarach Muay Thai, Koh Phangan</span></div>
+        <div><b>56</b><span>releases in the first week of testing</span></div>
+      </div></div>
+    </div>
+  </article>
+</section>
+
+<section class="replay sec" id="replay" aria-labelledby="replay-h">
+  <div class="wrap">
+    <div class="sh">
+      <span class="mono">Career · 2017 to now</span>
+      <h2 id="replay-h">Pros review the tape. Here's mine.</h2>
+      <p>Every pro reviews their games frame by frame. This is my career on one timeline, from pro stages to my own company. Tap a marker, or read the list below.</p>
+    </div>
+  </div>
+  <div class="tl-scroll">
+    <div class="tl" id="tl" style="--now:93%">
+      <div class="axis"><div class="done"></div></div>
+      <div class="playhead" aria-hidden="true"></div>
+    </div>
+  </div>
+  <div class="tl-detail" id="tl-detail" aria-live="polite">
+    <span class="mono" id="tl-when">Dec 2026 · Now</span>
+    <p id="tl-what">Running MOBA Trainer solo with AI agents, shipping a second product for Muay Thai gyms, and looking for the next team to build with.</p>
+  </div>
+  <p class="mono tl-hint">Swipe the timeline to rewind</p>
+</section>
+
+<section class="career" id="career" aria-label="Roles, newest first">
+  <div class="wrap">
+    <div class="jobs">
+      <div class="job"><span class="d">Dec 2026 to now</span><span class="r">Founder<small>Muay Thai clip pipeline</small></span><span class="w">Gym CCTV into social clips. First client: Chinarach Muay Thai.</span></div>
+      <div class="job"><span class="d">Nov 2024 to Nov 2025</span><span class="r">System Architect, contract<small>HighSky (Bittensor)</small></span><span class="w">Led 3 engineers on R&amp;D: coding-task harnesses, prediction markets, vertical video automation. Ran in parallel with MOBA Trainer.</span></div>
+      <div class="job"><span class="d">2024 to now</span><span class="r">Founder &amp; CEO<small>MOBA Trainer B.V.</small></span><span class="w">1M+ unique users, €13k MRR. Led 20 people for 9 months, now runs it solo with AI agents.</span></div>
+      <div class="job"><span class="d">Apr 2019 to Sep 2019</span><span class="r">Project Lead<small>M19 Esports</small></span><span class="w">Set up a 450 m² bootcamp, scouted and signed players, ran travel for 8.</span></div>
+      <div class="job"><span class="d">2018 to 2023</span><span class="r">Founder<small>Future Perfect, esports academy</small></span><span class="w">€90k profit in 2020 with a team of 15 contractors. Esports programme for managers with RANEPA university.</span></div>
+      <div class="job"><span class="d">Jul 2017 to Nov 2023</span><span class="r">Professional League of Legends player<small>RoX, Sector One, MOUZ NXT, NNO Prime</small></span><span class="w">Pro from 2017 to 2023. Challenger peak 6 seasons straight (S9 to S14), Rank 15 EU West: top 0.001% of 100M ranked players.</span></div>
+      <div class="job"><span class="d">Sep 2015 to Jun 2017</span><span class="r">European Law<small>Maastricht University</small></span><span class="w">Studied European Law before turning pro in 2017.</span></div>
+    </div>
+    <div class="off">
+      <div><span class="mono">Off the clock</span><b>3× European karate champion</b><span>Performs under pressure.</span></div>
+      <div><span class="mono">In game</span><b>Challenger, 6 seasons straight</b><span>Peak Rank 15, EU West: top 0.001% of 100M ranked players.</span></div>
+      <div><span class="mono">Languages</span><b>English, Russian</b><span>Both native. French professional, Dutch limited.</span></div>
+    </div>
+    <figure class="ranks"><a href="https://lolpros.gg/player/saviour" rel="noopener"><img src="assets/lolpros-seasons.webp" width="977" height="298" alt="Ranked history on lolpros.gg: Challenger peak in every season from 9 to 14" loading="lazy"></a><figcaption>Ranked history from <a href="https://lolpros.gg/player/saviour" rel="noopener">my lolpros.gg profile</a>.</figcaption></figure>
+  </div>
+</section>
+
+<section class="want sec wrap" id="want" aria-labelledby="want-h">
+  <div class="sh">
+    <span class="mono">What I'm looking for</span>
+    <h2 id="want-h">A startup that needs a builder who knows its users.</h2>
+    <p>Startups first, larger companies welcome. Gaming isn't a must: consumer apps, creator economy, edtech and AI products all fit.</p>
+  </div>
+  <div class="roles">
+    <div class="role"><span class="mono">First choice</span><h3>Founding PM or PM</h3><p>Zero to one, or a product finding its next stage of growth.</p></div>
+    <div class="role"><span class="mono">Equally</span><h3>Head of Community</h3><p>Where community and creators drive growth, not only support.</p></div>
+    <div class="role"><span class="mono">Adjacent</span><h3>Growth PM, creator partnerships, AI tooling</h3><p>Anywhere the playbook above applies.</p></div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <span class="mono">Contact</span>
+    <h2 id="contact-h">Your move.</h2>
+    <a class="mail" href="mailto:dvoretskiyvlad@gmail.com?subject=Role%20for%20Vlad">dvoretskiyvlad@gmail.com</a>
+    <div class="row2">
+      <a class="btn" href="mailto:dvoretskiyvlad@gmail.com?subject=Role%20for%20Vlad">Email me</a>
+      <a class="btn light" href="https://www.linkedin.com/in/vlad-dvoretskiy" rel="noopener">LinkedIn</a>
+      <button class="btn ghost" id="copy" type="button">Copy email</button>
+    </div>
+    <div class="facts">
+      <div><span class="mono">Based in</span><p>Thailand</p></div>
+      <div><span class="mono">Citizenship</span><p>Dutch, no EU work permit needed</p></div>
+      <div><span class="mono">Open to</span><p>Remote, or relocation anywhere</p></div>
+      <div><span class="mono">Upfront</span><p>MOBA Trainer runs lean on its agent system alongside a new role.</p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap">Vlad Dvoretskiy · Founder-PM · 2026</footer>
+
+<div class="dock" id="dock">
+  <a class="btn" href="mailto:dvoretskiyvlad@gmail.com?subject=Role%20for%20Vlad">Email me</a>
+  <a class="btn ghost" href="https://www.linkedin.com/in/vlad-dvoretskiy" rel="noopener">LinkedIn</a>
+</div>
+
+<script>
+(() => {
+  // Career markers: year as a decimal, label, detail, layout row
+  const events = [
+    [2017.55, "RoX", "Jul 2017 · Pro debut", "Signed my first professional League of Legends contract with RoX.", "up"],
+    [2018.3, "Future Perfect", "2018 · Founder", "Founded Future Perfect, a premium esports academy. €90k profit in 2020 with 15 contractors.", "lo"],
+    [2018.7, "Sector One", "Sep 2018 · Pro player", "Moved to Sector One, two years on the roster.", "up"],
+    [2019.3, "M19", "Apr 2019 · Project Lead", "Built a 450 m² bootcamp for M19 Esports and ran travel for 8 players.", "lo"],
+    [2022.0, "MOUZ NXT", "Jan 2022 · Pro player", "Joined MOUZ NXT.", "up"],
+    [2023.4, "NNO Prime", "May 2023 · Pro player", "Joined NNO Prime in the Prime League, my last pro team until Nov 2023.", "lo"],
+    [2024.1, "MOBA Trainer", "Early 2024 · Founder", "Founded MOBA Trainer: puzzles built from real ranked moments.", "up", 1],
+    [2024.85, "Open beta", "Nov 2024 · Launch", "MOBA Trainer opened its beta. The same month I started a contract as System Architect at HighSky.", "lo"],
+    [2026.15, "1M puzzles solved", "Feb 2026 · Milestone", "Players solved the 1,000,000th puzzle.", "up", 1],
+    [2026.45, "Ubisoft", "2026 · Partnership", "Ran a Rainbow Six Siege puzzle campaign with Ubisoft: 17,850 emails, 87.4% completion.", "lo"],
+    [2026.6, "Solo + AI", "Aug 2026 · Team of one", "Cut costs and took over product, engineering and releases, shipping 100+ pull requests a week with AI agents.", "up"],
+  ];
+  // Piecewise scale: the recent years get more room, like a replay slowed down near the end
+  const stops = [[2017, 0], [2020, 22], [2023, 34], [2025, 54], [2026, 65], [2027.1, 100]];
+  const pos = y => {
+    for (let i = 1; i < stops.length; i++) {
+      const [y0, p0] = stops[i - 1], [y1, p1] = stops[i];
+      if (y <= y1) return (p0 + (y - y0) / (y1 - y0) * (p1 - p0)).toFixed(2) + "%";
+    }
+    return "100%";
+  };
+  const tl = document.getElementById("tl");
+  for (let y = 2017; y <= 2027; y++) {
+    const s = document.createElement("span");
+    s.className = "yr"; s.style.left = pos(y); s.textContent = y;
+    tl.appendChild(s);
+  }
+  const when = document.getElementById("tl-when"), what = document.getElementById("tl-what");
+  const btns = events.map(([y, label, w, d, row, big]) => {
+    const b = document.createElement("button");
+    b.className = "mk " + row + (big ? " big" : "");
+    b.style.left = pos(y);
+    b.setAttribute("aria-pressed", "false");
+    b.setAttribute("aria-label", w + ". " + d);
+    b.innerHTML = '<span class="lab"><b>' + label + '</b>' + w.split(" · ")[0] + '</span>';
+    b.addEventListener("click", () => {
+      btns.forEach(x => x.setAttribute("aria-pressed", "false"));
+      b.setAttribute("aria-pressed", "true");
+      when.textContent = w; what.textContent = d;
+    });
+    tl.appendChild(b);
+    return b;
+  });
+  tl.style.setProperty("--now", pos(2026.95));
+  // On narrow screens start the replay at the recent end, where the work that matters most is
+  const sc = document.querySelector(".tl-scroll");
+  requestAnimationFrame(() => { if (sc.scrollWidth > sc.clientWidth) sc.scrollLeft = sc.scrollWidth; });
+
+  // Pause puzzle
+  const opts = [...document.querySelectorAll(".opt")], reveal = document.getElementById("reveal"), verdict = document.getElementById("verdict");
+  opts.forEach(o => o.addEventListener("click", () => {
+    opts.forEach(x => { x.removeAttribute("data-picked"); x.removeAttribute("data-his"); });
+    o.setAttribute("data-picked", "");
+    document.querySelector(".opt[data-right]").setAttribute("data-his", "");
+    opts.forEach(x => x.setAttribute("aria-pressed", String(x === o)));
+    verdict.textContent = o.hasAttribute("data-right") ? "You picked C. Same call as mine." : "You picked " + o.dataset.k.toUpperCase() + ". My call was C.";
+    reveal.classList.add("on");
+    document.getElementById("call").classList.add("picked");
+    reveal.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "nearest" });
+  }));
+
+  // Scroll state: reading progress drawn as a replay bar
+  const dock = document.getElementById("dock"), hero = document.querySelector(".hero"), contact = document.getElementById("contact");
+  let ticking = false;
+  const onScroll = () => {
+    const max = document.documentElement.scrollHeight - innerHeight;
+    const p = max > 0 ? Math.min(1, scrollY / max) : 0;
+    const past = hero.getBoundingClientRect().bottom < 0, atEnd = contact.getBoundingClientRect().top < innerHeight;
+    dock.classList.toggle("on", past && !atEnd);
+    ticking = false;
+  };
+  addEventListener("scroll", () => { if (!ticking) { requestAnimationFrame(onScroll); ticking = true; } }, { passive: true });
+  onScroll();
+
+  // Phones: each case leads with its numbers; the situation and calls open on tap
+  document.querySelectorAll(".play .more").forEach(m => {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "toggle"; b.textContent = "The situation and my calls";
+    b.setAttribute("aria-expanded", "false");
+    b.addEventListener("click", () => { const o = m.classList.toggle("open"); b.setAttribute("aria-expanded", o); });
+    m.appendChild(b);
+  });
+
+  // Reveal on scroll
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -10% 0px" });
+  document.querySelectorAll(".rv").forEach(el => io.observe(el));
+
+  // Sidebar: mark the space in view
+  const links = [...document.querySelectorAll("#spaces a")];
+  const spy = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + e.target.id));
+  }), { rootMargin: "-45% 0px -50% 0px" });
+  links.forEach(a => { const t = document.querySelector(a.getAttribute("href")); if (t) spy.observe(t); });
+
+  // Copy email
+  const copy = document.getElementById("copy");
+  copy.addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText("dvoretskiyvlad@gmail.com"); copy.textContent = "Copied"; }
+    catch { copy.textContent = "dvoretskiyvlad@gmail.com"; }
+    setTimeout(() => copy.textContent = "Copy email", 2000);
+  });
+})();
+</script>
+</body>
+</html>
